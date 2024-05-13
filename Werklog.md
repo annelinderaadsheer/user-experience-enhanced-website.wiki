@@ -51,6 +51,22 @@ Ik heb mijn bevindingen van break the web verwerkt in mijn opdracht en hierdoor 
 
 # Bouwen
 
+## POST-route
+<img width="660" alt="Scherm­afbeelding 2024-05-13 om 09 41 17" src="https://github.com/annelinderaadsheer/user-experience-enhanced-website/assets/144004885/efc6ac9b-37be-4584-aa9a-44067079a276">
+
+In deze code heb ik een POST-route aangemaakt in de App.js voor het verwerken van de formuliergegevens van het initiatief.
+De ontvangen form gegevens worden vanuit het verzoek (de request) en georganiseerd in een nieuw object (newAdvertisement). 
+
+## API
+<img width="608" alt="Scherm­afbeelding 2024-05-13 om 09 42 18" src="https://github.com/annelinderaadsheer/user-experience-enhanced-website/assets/144004885/8806734a-a105-43d0-a469-274d7b1d23c9">
+
+Vervolgens wordt deze data verzonden naar een API-eindpunt met behulp van de fetchJson-functie. Als er een succesvolle respons van de API wordt ontvangen, wordt de data zo bijgewerkt en wordt de gebruiker doorgestuurd naar de succespagina. 
+Als er fouten optreden tijdens het verzenden van de data naar de API of bij het ophalen van bijgewerkte data, wordt een foutmelding weergegeven en krijgt de gebruiker een Error.
+
+## Like button
+<img width="506" alt="Scherm­afbeelding 2024-05-13 om 09 32 00" src="https://github.com/annelinderaadsheer/user-experience-enhanced-website/assets/144004885/cc2a89c8-0400-4bd8-bf9a-6de928375226">
+
+In deze code heb ik een like button binnen de artikel sectie gemaakt. Het formulier heeft nog geen specifieke action en de method is ingesteld op POST. 
 
 
 
