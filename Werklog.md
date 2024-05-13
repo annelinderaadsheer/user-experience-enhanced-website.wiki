@@ -1,8 +1,6 @@
 
 ***
 
-> maandag 15 april 2024
-
 * Sprintplanning over User Experience met uitleg over de leertaak en de werkwijze van deze sprint. 
 * Workshop Core Web Vitals over performance en deeltaak Break-the-web.
 * Wiki alvast klaargezet. 
@@ -21,8 +19,6 @@ Ook hebben we gezamenlijk een schets gemaakt hoe we data kunnen posten en welke 
 
 ***
 
-> dinsdag 16 april 2024
-
 # Ontwerpen
 
 ## Sitemap / URL schets
@@ -36,8 +32,6 @@ Ik heb een wireflow schets gemaakt en uitgewerkt met de verschillende like butto
 
 ***
 
-> woensdag 17 april 2024
-
 # Ontwerpen
 
 ## Breakdown schets
@@ -47,8 +41,6 @@ Ik heb een breakdown schets gemaakt van hoe het initiatief eruit zou te komen zi
 
 ***
 
-> donderdag 18 april 2024
-
 # Testen
 
 <img width="1470" alt="Scherm­afbeelding 2024-05-08 om 10 55 53" src="https://github.com/annelinderaadsheer/user-experience-enhanced-website/assets/144004885/dd4147f1-fbd0-4881-9bc2-edcb9a6940c6">
@@ -57,7 +49,9 @@ Ik heb mijn bevindingen van break the web verwerkt in mijn opdracht en hierdoor 
 
 ***
 
-> vrijdag 29 april 2024
+# Bouwen
+
+
 
 
 
