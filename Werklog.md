@@ -57,13 +57,9 @@ Ik heb mijn bevindingen van break the web verwerkt in mijn opdracht en hierdoor 
 <img width="660" alt="Scherm­afbeelding 2024-05-13 om 09 41 17" src="https://github.com/annelinderaadsheer/user-experience-enhanced-website/assets/144004885/efc6ac9b-37be-4584-aa9a-44067079a276">
 
 In deze code heb ik een POST-route aangemaakt in de App.js voor het verwerken van de formuliergegevens van het initiatief.
-De ontvangen form gegevens worden vanuit het verzoek (de request) en georganiseerd in een nieuw object (newAdvertisement). 
+De ontvangen form gegevens worden vanuit het verzoek (de request) doorgestuurd naar de succespagina. Als er fouten optreden tijdens het verzenden van de data naar de API of bij het ophalen van bijgewerkte data, wordt een foutmelding weergegeven en krijgt de gebruiker een Error.
 
-### API
 <img width="608" alt="Scherm­afbeelding 2024-05-13 om 09 42 18" src="https://github.com/annelinderaadsheer/user-experience-enhanced-website/assets/144004885/8806734a-a105-43d0-a469-274d7b1d23c9">
-
-Vervolgens wordt deze data verzonden naar een API-eindpunt met behulp van de fetchJson-functie. Als er een succesvolle respons van de API wordt ontvangen, wordt de data zo bijgewerkt en wordt de gebruiker doorgestuurd naar de succespagina (deze heb ik nog niet aangemaakt). 
-Als er fouten optreden tijdens het verzenden van de data naar de API of bij het ophalen van bijgewerkte data, wordt een foutmelding weergegeven en krijgt de gebruiker een Error.
 
 ## Like button
 
@@ -74,7 +70,6 @@ Ik heb mijn like button gebouwd in de article, en er een form omheen omheen geze
 Wanneer iemand nu op de 'like' knop klikt voor het initiatief, krijgt het initiatief een like meer. 
 Eerst wordt er gekeken of het initiatief gevonden kan worden. Als dat zo is, wordt het aantal likes toegevoegd aan het initatief. Als er iets misgaat, komt er een foutmelding. 
 
-
 Ik heb in het initiatief ook een optie gemaakt waarin je het 'aantal likes' kunt bekijken. 
 
 <img width="519" alt="Scherm­afbeelding 2024-05-14 om 15 00 54" src="https://github.com/annelinderaadsheer/user-experience-enhanced-website/assets/144004885/49d62bb2-df5d-4816-8263-73c819d4a9e2">
@@ -82,4 +77,6 @@ Ik heb in het initiatief ook een optie gemaakt waarin je het 'aantal likes' kunt
 Zo zie je ook, dat als je op de 'like button' drukt, er telkens een like bijkomt. 
 
 <img width="783" alt="Scherm­afbeelding 2024-05-14 om 15 00 10" src="https://github.com/annelinderaadsheer/user-experience-enhanced-website/assets/144004885/b86f3049-0b10-44ea-882c-2d3ae8d421c3">
+
+De like wordt toegevoegd aan het initiatief en daarna terug gestuurd naar de vraag-aanbod pagina.
 
